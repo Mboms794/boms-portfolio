@@ -1,0 +1,65 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+.project-subtitle {
+  color: #39d6a1 !important;
+  font-weight: 600;
+  margin: 8px 0 18px;
+}
+
+.feature-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 15px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: #edf2f4;
+}
+
+.project-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  color: #a9b5b9;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.project-features div {
+  background: #152521;
+  padding: 13px;
+  border-radius: 6px;
+}
+
+@media (max-width: 560px) {
+  .project-features {
+    grid-template-columns: 1fr;
+  }
+}
